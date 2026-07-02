@@ -1,17 +1,38 @@
 import Script from "next/script";
 
 /**
- * GA4 + Meta Pixel, activated by env vars so no tracking ships until IDs exist:
- *   NEXT_PUBLIC_GA4_ID        e.g. G-XXXXXXXXXX
- *   NEXT_PUBLIC_META_PIXEL_ID e.g. 1234567890
+ * Tracking, activated by env vars so nothing ships until IDs exist:
+ *   NEXT_PUBLIC_GTM_ID        e.g. GTM-XXXXXXX  (preferred — manage all tags in GTM)
+ *   NEXT_PUBLIC_GA4_ID        e.g. G-XXXXXXXXXX (direct GA4, skip if GA4 runs via GTM)
+ *   NEXT_PUBLIC_META_PIXEL_ID e.g. 1234567890   (direct Pixel, skip if Pixel runs via GTM)
  * NEXT_PUBLIC_* vars are inlined at build time — rebuild after setting them.
  */
 export default function Analytics() {
+  const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
   const gaId = process.env.NEXT_PUBLIC_GA4_ID;
   const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 
   return (
     <>
+      {gtmId && (
+        <>
+          <Script id="gtm" strategy="afterInteractive">
+            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+              new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+              j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+              })(window,document,'script','dataLayer','${gtmId}');`}
+          </Script>
+          <noscript>
+            <iframe
+              src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+              height="0"
+              width="0"
+              style={{ display: "none", visibility: "hidden" }}
+            />
+          </noscript>
+        </>
+      )}
       {gaId && (
         <>
           <Script

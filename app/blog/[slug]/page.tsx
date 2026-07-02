@@ -24,6 +24,14 @@ export function generateMetadata({
       type: "article",
       title: post.title,
       description: post.excerpt,
+      publishedTime: post.date,
+      images: [{ url: "/og.png", width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images: ["/og.png"],
     },
   };
 }
@@ -46,8 +54,33 @@ export default function BlogPostPage({
 
   const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    dateModified: post.date,
+    image: "https://cheerupdigital.com/og.png",
+    url: `https://cheerupdigital.com/blog/${post.slug}`,
+    author: { "@type": "Organization", name: "Cheerup Digital" },
+    publisher: {
+      "@type": "Organization",
+      name: "Cheerup Digital",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://cheerupdigital.com/cheerup-logo-v4.png",
+      },
+    },
+    mainEntityOfPage: `https://cheerupdigital.com/blog/${post.slug}`,
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
       <article className="relative overflow-hidden pt-32 md:pt-40">
         <Aurora intensity="subtle" />
         <div

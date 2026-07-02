@@ -287,6 +287,37 @@ export const team = [
   { name: "Meera Iyer", role: "Head of Automation & AI", initials: "MI" },
 ];
 
+export const faqs = [
+  {
+    q: "How quickly will my clinic see results?",
+    a: "Paid campaigns typically generate their first qualified consultations within 2–4 weeks. A predictable, optimised pipeline usually takes 90 days as landing pages, follow-up automation and creative testing compound. SEO and authority building keep compounding from there.",
+  },
+  {
+    q: "Do you only work with skin, hair and aesthetic clinics?",
+    a: "Yes — deliberately. Healthcare marketing has its own patient psychology, consideration cycles and compliance sensitivities. Specialising in one category means every playbook we deploy has already been proven in clinics like yours.",
+  },
+  {
+    q: "What makes Cheerup Digital different from a typical marketing agency?",
+    a: "Agencies sell campaigns; we build growth systems. Every engagement runs on our Attract → Convert → Scale framework with CRM tracking, WhatsApp automation and AI lead qualification — and we measure success in booked consultations and revenue, never clicks or impressions.",
+  },
+  {
+    q: "How much does it cost to work with you?",
+    a: "Engagements are tailored to your clinic's goals and stage. Most partners invest between ₹1L and ₹7L per month across management and ad spend. Book a consultation and we'll map a plan — and the expected return — before you commit to anything.",
+  },
+  {
+    q: "Do I need to sign a long-term contract?",
+    a: "No lock-ins. We work in quarterly partnerships because meaningful growth data takes a full quarter — but we earn the renewal with results, not paperwork.",
+  },
+  {
+    q: "How does the AI Growth Engine actually help my clinic?",
+    a: "It answers enquiries within seconds on WhatsApp, scores every lead by intent so your front desk calls the hottest patients first, automates follow-up until booking, and reports exactly which rupee of spend produced which consultation.",
+  },
+  {
+    q: "Which cities do you work with?",
+    a: "We're based in Saket, New Delhi with deep experience in the Delhi NCR market, and we partner with clinics across India — everything we run is managed remotely with live dashboards.",
+  },
+];
+
 export const blogCategories = [
   "All",
   "Delhi Market",
@@ -315,6 +346,79 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "delhi-doctor-authority-playbook",
+    title: "How Delhi's Top Doctors Build Authority That Fills Consultation Calendars",
+    excerpt:
+      "In a city with 4,500+ clinics, patients choose the doctor they already trust. The authority playbook Delhi's busiest clinicians use to arrive pre-sold.",
+    category: "Delhi Market",
+    author: "Aarav Shah",
+    date: "2026-06-29",
+    readTime: "8 min read",
+    image: "/blog/doctor-authority.svg",
+    featured: false,
+    content: [
+      { type: "p", text: "Here's a pattern we see across Delhi NCR every week: two clinics on the same road, similar equipment, similar pricing, similar outcomes. One has a three-week waitlist. The other is discounting to fill chairs. The difference is almost never clinical skill — it's whose doctor the patient already trusts before they ever call." },
+      { type: "h2", text: "Why authority decides in Delhi more than anywhere" },
+      { type: "p", text: "Delhi commands India's highest aesthetic ticket sizes — around ₹44,000 for skin rejuvenation, roughly 20% above other metros. At those prices, patients don't impulse-buy. They research. They watch the doctor's videos, read reviews, check Instagram, and shortlist two or three names before booking a single consult." },
+      { type: "list", items: [
+        "Aesthetic patients typically need 5–8 touchpoints before booking — authority content is what fills those touchpoints.",
+        "With clinic count up from ~2,800 (2018) to ~4,500 (2023), a doctor's visible reputation is the tiebreaker.",
+        "A patient who arrives pre-sold converts at consult far more often — and negotiates less.",
+      ]},
+      { type: "h2", text: "The authority stack, layer by layer" },
+      { type: "p", text: "Authority isn't 'being on social media'. It's a deliberate stack, built in this order:" },
+      { type: "list", items: [
+        "Google foundation — a fully-built profile, steady review velocity, and treatment pages that rank for your name + specialty.",
+        "One flagship niche — the doctor becomes the name for one signature treatment first (hair transplant, acne scars, injectables), not everything at once.",
+        "Short-form video cadence — 2–3 reels a week answering the exact questions patients ask in consults.",
+        "Long-form trust assets — YouTube explainers and podcast appearances that do the heavy convincing while you sleep.",
+        "Proof loops — before/afters, patient stories and press mentions recycled across every channel.",
+      ]},
+      { type: "h2", text: "The consistency problem (and how AI fixes it)" },
+      { type: "p", text: "Every doctor starts this playbook; most quit by week six because clinical schedules don't leave time for content. This is where an AI content system changes the economics: one 30-minute filming session a month becomes 12+ reels, 4 blog posts and a month of captions — the doctor provides expertise, the system handles volume." },
+      { type: "quote", text: "Patients don't choose the best doctor. They choose the doctor they're most sure about." },
+      { type: "p", text: "Authority building is one of the four pillars we run for clinics at Cheerup Digital — alongside acquisition, automation and creative. Start it now, because it compounds: every video published this month is still converting patients two years from now." },
+    ],
+  },
+  {
+    slug: "google-vs-meta-ads-delhi-clinics",
+    title: "Google Ads vs Meta Ads for Delhi Aesthetic Clinics: Where Should Your Budget Go?",
+    excerpt:
+      "Cost per booked consultation in metros has climbed to $180–320. Here's how Delhi clinics should split budget between Google and Meta — by treatment economics, not opinion.",
+    category: "Patient Acquisition",
+    author: "Diya Nair",
+    date: "2026-06-24",
+    readTime: "9 min read",
+    image: "/blog/ads-budget.svg",
+    featured: false,
+    content: [
+      { type: "p", text: "It's the most common question Delhi clinic owners ask us: 'Should we run Google Ads or Meta Ads?' It's also the wrong question. The right one is: which platform matches the economics of each treatment you sell — because Google and Meta do fundamentally different jobs in your funnel." },
+      { type: "h2", text: "The stakes: acquisition costs have doubled" },
+      { type: "p", text: "Cost per booked consultation for injectables in major metros has climbed to roughly $180–320, up from $120–210 three years ago. In a market as saturated as Delhi NCR, spraying budget across platforms without a system is how clinics quietly bleed margin." },
+      { type: "h2", text: "What Google Ads does best: capture existing demand" },
+      { type: "list", items: [
+        "Wins patients actively searching 'hair transplant cost Delhi' or 'best skin clinic Saket' — highest intent traffic that exists.",
+        "Ideal for high-ticket, high-research treatments: transplants, laser packages, injectables.",
+        "Expensive per click in Delhi's competitive keywords — but cheapest per *booked consult* when the landing page and follow-up are right.",
+      ]},
+      { type: "h2", text: "What Meta Ads does best: create demand and stay top of mind" },
+      { type: "list", items: [
+        "Puts stunning before/afters and offers in front of patients who weren't searching yet — demand creation.",
+        "Ideal for recurring and offer-led treatments: facials, laser hair removal, skin boosters, memberships.",
+        "Retargeting is the quiet workhorse: warming the 95% of visitors who didn't book on the first visit through their 5–8 touchpoints.",
+      ]},
+      { type: "h2", text: "The split we actually deploy" },
+      { type: "p", text: "For most Delhi clinics we start around 60/40 — Google favored for high-ticket intent capture, Meta for demand creation and retargeting — then let consultation data, not opinions, rebalance it monthly. Two rules never change:" },
+      { type: "list", items: [
+        "Never send paid traffic to your homepage — every treatment gets a conversion-built landing page.",
+        "Platform choice matters less than speed-to-lead: responding within 5 minutes can lift conversion up to 100x versus 30 minutes.",
+        "Track cost per booked consultation and consult-to-treatment rate — never cost per click.",
+      ]},
+      { type: "quote", text: "Google harvests demand. Meta plants it. Profitable clinics run both — with a system that catches every lead in minutes." },
+      { type: "p", text: "This is the Attract stage of our growth framework, and it only pays off when the Convert stage (landing pages, WhatsApp automation, AI lead scoring) is wired underneath it. If your ads feel expensive, the fix is usually the system — not the platform." },
+    ],
+  },
   {
     slug: "delhi-aesthetic-clinics-revenue-struggle",
     title: "Why Delhi's Aesthetic Clinics Are Booming — Yet Struggling to Grow Revenue",

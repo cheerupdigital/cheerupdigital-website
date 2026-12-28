@@ -14,7 +14,7 @@
 - Creative production: reels, ad creative and content systems for clinics
 
 ## Framework
-Attract (high-intent patients via ads, SEO and content) → Convert (landing pages, CRM, WhatsApp automation, zero-leak follow-up) → Scale (doctor authority, patient retention, AI systems).
+Attract (high-intent patients via ads, SEO and content) -> Convert (landing pages, CRM, WhatsApp automation, zero-leak follow-up) -> Scale (doctor authority, patient retention, AI systems).
 
 ## Key pages
 - Homepage: https://cheerupdigital.com/

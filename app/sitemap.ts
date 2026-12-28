@@ -14,13 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
-      images: [
-        `${BASE}/redesign/logo.png`,
-        `${BASE}/redesign/hero-clinic.jpg`,
-        `${BASE}/redesign/skin-clinic.jpg`,
-        `${BASE}/redesign/hair-clinic.jpg`,
-        `${BASE}/redesign/aesthetic-clinic.jpg`,
-      ],
     },
   ];
 }

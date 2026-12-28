@@ -1,23 +1,21 @@
 import type { Metadata } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Bricolage_Grotesque, Manrope } from "next/font/google";
 import "./globals.css";
-import SmoothScroll from "@/components/SmoothScroll";
-import CustomCursor from "@/components/CustomCursor";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import PageTransition from "@/components/PageTransition";
 import Analytics from "@/components/Analytics";
 
-const inter = Inter({
+// Redesign fonts (same families/weights the standalone HTML loaded
+// from Google Fonts), self-hosted by next/font at build time.
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-inter",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-manrope",
   display: "swap",
 });
 
-const sora = Sora({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sora",
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-bricolage",
   display: "swap",
 });
 
@@ -43,6 +41,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Cheerup Digital" }],
   creator: "Cheerup Digital",
+  icons: {
+    icon: "/redesign/logo.png",
+  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -75,9 +76,9 @@ const businessSchema = {
   "@type": "ProfessionalService",
   name: "Cheerup Digital",
   url: SITE_URL,
-  logo: `${SITE_URL}/cheerup-logo-v4.png`,
+  logo: `${SITE_URL}/redesign/logo.png`,
   image: `${SITE_URL}/og.png`,
-  slogan: "Let's Grow Together",
+  slogan: "We build each other up",
   description:
     "Growth partner for skin, hair and aesthetic clinics. More consultations, stronger doctor brands and predictable patient acquisition systems.",
   email: "info@cheerupdigital.com",
@@ -104,20 +105,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${sora.variable}`}>
-      <body className="bg-base text-ink antialiased">
+    <html lang="en" className={`${manrope.variable} ${bricolage.variable}`}>
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
         />
         <Analytics />
-        <div className="noise" aria-hidden />
-        <SmoothScroll>
-          <CustomCursor />
-          <Navbar />
-          <PageTransition>{children}</PageTransition>
-          <Footer />
-        </SmoothScroll>
+        {children}
       </body>
     </html>
   );

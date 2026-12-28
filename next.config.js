@@ -17,6 +17,35 @@ const nextConfig = {
       { source: "/blog", destination: "/#home", permanent: false },
       { source: "/blog/:slug", destination: "/#home", permanent: false },
       { source: "/contact", destination: "/#contact", permanent: false },
+      { source: "/faq", destination: "/#faq", permanent: false },
+      { source: "/faqs", destination: "/#faq", permanent: false },
+    ];
+  },
+  // Machine-readable brand files for AI answer engines: serve them
+  // with explicit content types so crawlers parse them correctly.
+  async headers() {
+    return [
+      {
+        source: "/llms.txt",
+        headers: [
+          { key: "Content-Type", value: "text/plain; charset=utf-8" },
+          { key: "Cache-Control", value: "public, max-age=86400" },
+        ],
+      },
+      {
+        source: "/llms-full.txt",
+        headers: [
+          { key: "Content-Type", value: "text/plain; charset=utf-8" },
+          { key: "Cache-Control", value: "public, max-age=86400" },
+        ],
+      },
+      {
+        source: "/brand-facts.json",
+        headers: [
+          { key: "Content-Type", value: "application/json; charset=utf-8" },
+          { key: "Cache-Control", value: "public, max-age=86400" },
+        ],
+      },
     ];
   },
 };

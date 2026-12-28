@@ -524,11 +524,11 @@ export default function Home() {
 
       <main>
   
-        <section className="hero" id="home">
+        <section className="hero" id="home" aria-labelledby="home-heading">
           <div className="wrap hero-grid">
             <div>
               <span className="chip"><span className="dot"></span>Growth partner for skin, hair &amp; aesthetic clinics</span>
-              <h1>We help clinics <span className="hl">grow faster.</span></h1>
+              <h1 id="home-heading">We help clinics <span className="hl">grow faster.</span></h1>
               <p className="sub">Generate <strong>more consultations</strong>, build <strong>doctor authority</strong> and scale revenue through proven growth systems — not guesswork.</p>
               <div className="cta-row">
                 <a className="btn btn-yellow" href="#contact">Book a growth consultation</a>
@@ -567,11 +567,11 @@ export default function Home() {
         </div>
 
   
-        <section className="section">
+        <section className="section" id="problem" aria-labelledby="problem-heading">
           <div className="wrap problem-grid">
             <div className="reveal">
               <p className="kicker">The real problem</p>
-              <h2>Most clinics don’t have a marketing problem. They have a growth problem.</h2>
+              <h2 id="problem-heading">Most clinics don’t have a marketing problem. They have a growth problem.</h2>
               <p className="lede">More leads won’t fix a leaky funnel. Predictable growth comes from systems — across attraction, conversion and retention — working together, so growth becomes a process you can measure, not a gamble you hope pays off.</p>
             </div>
             <ul className="pain-list reveal">
@@ -595,11 +595,11 @@ export default function Home() {
         </section>
 
   
-        <section className="section" style={{ paddingTop: 0 }}>
+        <section className="section" id="who-we-help" aria-labelledby="who-we-help-heading" style={{ paddingTop: 0 }}>
           <div className="wrap">
             <div className="reveal">
               <p className="kicker">Who we help</p>
-              <h2>Built only for clinics like yours.</h2>
+              <h2 id="who-we-help-heading">Built only for skin, hair and aesthetic clinics like yours.</h2>
               <p className="lede">No generalist playbooks. Every campaign, page and follow-up is engineered around treatment economics and booked consultations.</p>
             </div>
             <div className="cards">
@@ -632,11 +632,11 @@ export default function Home() {
         </section>
 
   
-        <section className="section" id="services" style={{ paddingTop: 24 }}>
+        <section className="section" id="services" aria-labelledby="services-heading" style={{ paddingTop: 24 }}>
           <div className="wrap">
             <div className="reveal">
               <p className="kicker">What we do</p>
-              <h2>Everything your clinic needs to grow predictably.</h2>
+              <h2 id="services-heading">Clinic digital marketing services: everything your clinic needs to grow predictably.</h2>
               <p className="lede">Four connected capabilities that move a patient from first impression to loyal advocate — delivered by specialists who only work with clinics.</p>
             </div>
             <div className="acc" id="servicesAcc">
@@ -672,11 +672,11 @@ export default function Home() {
         </section>
 
   
-        <section className="section framework" id="framework">
+        <section className="section framework" id="framework" aria-labelledby="framework-heading">
           <div className="wrap">
             <div className="reveal">
               <p className="kicker">The Cheerup growth framework</p>
-              <h2>Three stages that turn spend into predictable revenue.</h2>
+              <h2 id="framework-heading">Three stages that turn clinic marketing spend into predictable revenue.</h2>
               <p className="lede">Every engagement runs through the same operating system — so you always know where the next consultations are coming from.</p>
             </div>
             <div className="stages">
@@ -705,13 +705,13 @@ export default function Home() {
         </section>
 
   
-        <section className="section" id="about">
+        <section className="section" id="about" aria-labelledby="about-heading">
           <div className="wrap">
             <div className="panel reveal">
               <div>
                 <img className="logo-big" src="/redesign/logo.png" alt="Cheerup Digital — We build each other up" width="1000" height="246" loading="lazy" />
-                <h2>We build each other up.</h2>
-                <p className="lede">That’s not just our tagline — it’s how we work. Your growth is our growth, measured in booked consultations, not vanity clicks.</p>
+                <h2 id="about-heading">We build each other up.</h2>
+                <p className="lede">Cheerup Digital is a digital marketing agency in Saket, New Delhi, and a growth partner exclusively for skin, hair and aesthetic clinics in Delhi NCR and across India. “We build each other up” is not just our tagline — it’s how we work, measured in booked consultations, not vanity clicks.</p>
               </div>
               <ul className="panel-points">
                 <li>
@@ -732,11 +732,56 @@ export default function Home() {
         </section>
 
   
-        <section className="section" id="contact" style={{ paddingTop: 24 }}>
+
+        <section className="section faq" id="faq" aria-labelledby="faq-heading" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <div className="reveal">
+              <p className="kicker">Questions, answered</p>
+              <h2 id="faq-heading">Digital marketing for skin, hair and aesthetic clinics — FAQs.</h2>
+              <p className="lede">Straight answers about how Cheerup Digital helps clinics in Delhi and across India grow. Anything else, ask us on a <a href="#contact">growth consultation call</a>.</p>
+            </div>
+            <div className="faq-list">
+              <details className="faq-item reveal">
+                <summary><h3>What does Cheerup Digital do?</h3></summary>
+                <p>Cheerup Digital is a digital marketing agency and growth partner for skin, hair and aesthetic clinics. Based in Saket, New Delhi, it helps clinics generate more consultations, build doctor authority and create predictable patient acquisition systems through paid ads, SEO, landing pages, CRM and WhatsApp automation, AI lead qualification and creative production.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>Which clinics does Cheerup Digital work with?</h3></summary>
+                <p>Cheerup Digital works only with skin clinics, hair clinics and aesthetic clinics, with a primary focus on high-ticket clinics in Delhi and the Delhi NCR region, and partnerships with clinics across India.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>Where is Cheerup Digital based?</h3></summary>
+                <p>Cheerup Digital is based in Saket, New Delhi, India, and works remotely with skin, hair and aesthetic clinics across India. You can reach the team at +91 80155 66509 or info@cheerupdigital.com.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>How does patient acquisition for a clinic work?</h3></summary>
+                <p>Cheerup Digital uses a three-stage framework: Attract high-intent patients with Google Ads, Meta Ads, SEO and content; Convert enquiries into booked consultations with landing pages, CRM, WhatsApp automation and lead tracking; then Scale with doctor personal branding, video marketing, patient retention and AI systems.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>Should a clinic use Google Ads or Meta Ads?</h3></summary>
+                <p>Google Ads captures patients already searching for a treatment, while Meta Ads creates demand and builds doctor authority with people who are not searching yet. Cheerup Digital typically combines both, optimised to booked consultations and treatment economics rather than clicks.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>How fast will a clinic see results?</h3></summary>
+                <p>Paid campaigns can generate enquiries quickly, but a predictable, optimised consultation pipeline is built over time as campaigns, landing pages and follow-up systems are tested and improved. Cheerup Digital maps this honestly in a 90-day growth plan during the first consultation, rather than promising instant results.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>What makes Cheerup Digital different from a generalist agency?</h3></summary>
+                <p>Cheerup Digital works only with skin, hair and aesthetic clinics, and measures success in booked consultations, not vanity clicks. Its founder previously built return on ad spend from 3x to 7.9x while working with SkinQure and created a complete end-to-end lead-handling system there; that experience shapes the Attract, Convert and Scale system used for clinic partners.</p>
+              </details>
+              <details className="faq-item reveal">
+                <summary><h3>How do we start working with Cheerup Digital?</h3></summary>
+                <p>Book a growth consultation using the form on this page, by WhatsApp or call on +91 80155 66509, or by email at info@cheerupdigital.com. The first call includes a funnel teardown and a clear 90-day growth plan, with no pressure to proceed.</p>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" id="contact" aria-labelledby="contact-heading" style={{ paddingTop: 24 }}>
           <div className="wrap contact-grid">
             <div className="reveal">
               <p className="kicker">Let’s grow together</p>
-              <h2>Book your growth consultation.</h2>
+              <h2 id="contact-heading">Book your clinic growth consultation.</h2>
               <p className="lede">Tell us about your clinic. We’ll come prepared with a clear view of where your next wave of consultations can come from.</p>
               <ol className="call-steps">
                 <li><span className="n">1</span><div><h3>Funnel teardown</h3><p>We review your current acquisition journey and pinpoint exactly where consultations are leaking.</p></div></li>
@@ -816,6 +861,7 @@ export default function Home() {
               <a href="#home">Home</a>
               <a href="#services">Services</a>
               <a href="#framework">Framework</a>
+              <a href="#faq">Clinic marketing FAQs</a>
               <a href="#contact">Book a consultation</a>
             </nav>
             <nav aria-label="Contact">

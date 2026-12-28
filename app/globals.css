@@ -486,3 +486,18 @@
     html.anim .stage:not(.in) .big{clip-path:none}
     html.anim .pain-list li:not(.in) .n,html.anim .call-steps li:not(.in) .n{transform:none}
   }
+
+  /* ---------- FAQ (SEO/AEO content layer) ---------- */
+  .faq-list{margin-top:44px;border-top:1px solid var(--line);max-width:860px}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-item summary{cursor:pointer;list-style:none;display:flex;align-items:center;
+    justify-content:space-between;gap:20px;padding:22px 4px;min-height:48px}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary h3{font-size:clamp(18px,2.2vw,22px);font-weight:700}
+  .faq-item summary::after{content:"+";flex:none;width:42px;height:42px;border-radius:50%;
+    border:1.5px solid var(--line);display:grid;place-items:center;font-size:22px;font-weight:700;
+    transition:transform .3s ease,background .3s ease}
+  .faq-item[open ] summary::after{transform:rotate(45deg);background:var(--yellow);border-color:var(--yellow);color:#0b1e4b}
+  .faq-item p{color:var(--muted);max-width:46em;padding:0 4px 24px}
+  .faq .lede a{color:var(--blue);font-weight:700}
+  @media (prefers-color-scheme: dark){ .faq .lede a{color:var(--yellow)} }

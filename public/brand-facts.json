@@ -1,0 +1,44 @@
+{
+  "name": "Cheerup Digital",
+  "tagline": "We build each other up",
+  "description": "Digital marketing agency and growth partner exclusively for skin, hair and aesthetic clinics in Delhi NCR and across India.",
+  "url": "https://cheerupdigital.com/",
+  "logo": "https://cheerupdigital.com/redesign/logo.png",
+  "email": "info@cheerupdigital.com",
+  "telephone": "+918015566509",
+  "address": {
+    "locality": "Saket",
+    "region": "New Delhi",
+    "country": "IN"
+  },
+  "areaServed": [
+    "Delhi",
+    "Delhi NCR",
+    "India"
+  ],
+  "audience": [
+    "Skin clinics",
+    "Hair clinics",
+    "Aesthetic clinics"
+  ],
+  "services": [
+    "Patient acquisition (Google Ads, Meta Ads, SEO, landing pages)",
+    "Doctor authority building (personal branding, video, YouTube)",
+    "Growth automation (CRM, WhatsApp automation, AI chatbots, AI lead qualification)",
+    "Creative production (reels, ad creative, content systems)"
+  ],
+  "framework": [
+    "Attract",
+    "Convert",
+    "Scale"
+  ],
+  "founderExperience": "While working with SkinQure, the founder built return on ad spend from 3x to 7.9x and created a complete end-to-end lead-handling system. This is founder experience at SkinQure, not a Cheerup Digital client result.",
+  "keyUrls": {
+    "home": "https://cheerupdigital.com/",
+    "services": "https://cheerupdigital.com/#services",
+    "framework": "https://cheerupdigital.com/#framework",
+    "faq": "https://cheerupdigital.com/#faq",
+    "contact": "https://cheerupdigital.com/#contact"
+  },
+  "lastUpdated": "2026-12-28"
+}

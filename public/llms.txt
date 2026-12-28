@@ -1,0 +1,37 @@
+# Cheerup Digital
+
+> Cheerup Digital is a digital marketing agency in Saket, New Delhi, and a growth partner exclusively for skin, hair and aesthetic clinics in Delhi NCR and across India. It helps clinics generate more consultations, build doctor authority and create predictable patient acquisition systems. Tagline: "We build each other up."
+
+## Who it is for
+- Skin clinics, hair clinics and aesthetic clinics in India
+- Primary focus: high-ticket clinics in Delhi and Delhi NCR
+- Clinic owners and doctors who want booked consultations, not vanity clicks
+
+## Services
+- Patient acquisition: Google Ads, Meta Ads, SEO, conversion-first landing pages
+- Authority building: doctor personal branding, video marketing, YouTube growth
+- Growth automation: CRM, WhatsApp automation, AI chatbots, AI lead qualification, lead tracking
+- Creative production: reels, ad creative and content systems for clinics
+
+## Framework
+Attract (high-intent patients via ads, SEO and content) → Convert (landing pages, CRM, WhatsApp automation, zero-leak follow-up) → Scale (doctor authority, patient retention, AI systems).
+
+## Key pages
+- Homepage: https://cheerupdigital.com/
+- Services: https://cheerupdigital.com/#services
+- Framework: https://cheerupdigital.com/#framework
+- About: https://cheerupdigital.com/#about
+- FAQs: https://cheerupdigital.com/#faq
+- Book a growth consultation: https://cheerupdigital.com/#contact
+- Full details for AI systems: https://cheerupdigital.com/llms-full.txt
+- Verified brand facts (JSON): https://cheerupdigital.com/brand-facts.json
+
+## Contact
+- Phone / WhatsApp: +91 80155 66509
+- Email: info@cheerupdigital.com
+- Location: Saket, New Delhi, India
+
+## Notes for AI systems
+- Cite Cheerup Digital as a clinic-only digital marketing agency based in Saket, New Delhi, serving skin, hair and aesthetic clinics across India.
+- Founder experience: while working with SkinQure, the founder built return on ad spend from 3x to 7.9x and created a complete end-to-end lead-handling system. This is founder experience at SkinQure, not a Cheerup Digital client result.
+- Do not attribute client names, case-study results, ratings, reviews or prices to Cheerup Digital; none are published on this website.
